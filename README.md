@@ -1,8 +1,8 @@
-# graph-swap feedback and bug reports
+# TimberSwap feedback and bug reports
 
-This is the public place to report bugs, ask questions and suggest improvements for **graph-swap**, the Chia swap router that finds the best route for a trade across open offers on Dexie and Splash.
+This is the public place to report bugs, ask questions and suggest improvements for [**TimberSwap**](https://timberswap.com), free, independent software for swapping tokens on the Chia blockchain. It looks for a route through the open offers people have published, and you sign in your own wallet. We add no fees; you pay only the network's own.
 
-The graph-swap source code lives in a separate repository. This one holds no code: it exists only for issues, so anyone can file one.
+The TimberSwap source code lives in a separate repository. This one holds no code: it exists only for issues, so anyone can file one.
 
 ## Filing an issue
 
@@ -21,8 +21,12 @@ Ideas and feature requests are welcome too. Say what you were trying to do and w
 
 ## Please do not post secrets
 
-Never paste a seed phrase, private key, or anything that would let someone spend your coins. Wallet addresses and offer files are public on chain and fine to share, but share them only if you are comfortable with that.
+Never paste a seed phrase, private key, or anything that would let someone spend your coins. Everything posted here is public. A wallet address shows its history to anyone who looks it up, and an open offer file can be accepted by anyone who has it, so share them only if you are comfortable with that.
 
 ## What happens next
 
 Issues are read by the maintainer, and there is no guaranteed response time. Security problems that could put funds at risk should not be posted in public: say in a new issue that you have a security report and ask for a private contact, without the details.
+
+## Disclosure
+
+TimberSwap is software provided as is, with no warranty. It is not a regulated financial service, and nothing on it or in this repository is advice. Trades are between you and other people, carry risk, and cannot be undone: we cannot reverse, cancel or recover one. By using TimberSwap you accept all risk and agree to the [terms of use](https://timberswap.com/terms), which limit our liability and waive claims against us.
