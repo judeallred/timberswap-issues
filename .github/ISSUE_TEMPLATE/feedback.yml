@@ -1,10 +1,10 @@
 name: Feedback or bug report
-description: Tell us what went wrong, or what would make graph-swap better.
+description: Tell us what went wrong, or what would make TimberSwap better.
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to write this up! Every report helps make graph-swap better.
+        Thanks for taking the time to write this up! Every report helps make TimberSwap better.
 
         A few quick tips: fill in what you can and skip what you can't. **Never paste a seed phrase or private key.** If you found a security problem that could put funds at risk, don't describe it here; just say you have a security report and ask for a private contact.
   - type: dropdown
