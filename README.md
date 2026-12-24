@@ -29,4 +29,4 @@ Issues are read by the maintainer, and there is no guaranteed response time. Sec
 
 ## Disclosure
 
-TimberSwap is software provided as is, with no warranty. It is not a regulated financial service, and nothing on it or in this repository is advice. Trades are between you and other people, carry risk, and cannot be undone: we cannot reverse, cancel or recover one. By using TimberSwap you accept all risk and agree to the [terms of use](https://timberswap.com/terms), which limit our liability and waive claims against us.
+TimberSwap is software provided as is, with no warranty. It is not a regulated financial service, and nothing on it or in this repository is advice. Transactions are between you and other people, carry risk, and can't be undone: we cannot reverse, cancel or recover one. By using TimberSwap you accept all risk and agree to the [terms of use](https://timberswap.com/terms), which limit our liability and waive claims against us.
